@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Second",
+    "pages/MyFirst",
+    "pages/CustomButton",
+    "pages/ConditionPage",
+    "pages/LoopPage",
+    "pages/component/ImageParamenter",
+    "pages/component/ImageSizePage",
+    "pages/CounterPage",
+    "pages/TabsPage",
+    "pages/car/mainPage",
+    "pages/car/otherPages/FirstPage"
+  ]
+}

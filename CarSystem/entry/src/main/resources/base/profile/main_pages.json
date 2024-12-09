@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/otherPages/Page1",
+    "pages/otherPages/Page2",
+    "pages/otherPages/Page3",
+    "pages/otherPages/Page4",
+    "pages/otherPages/Page5",
+    "pages/otherPages/Page6",
+    "pages/otherPages/Page7",
+    "pages/otherPages/Page8"
+  ]
+}

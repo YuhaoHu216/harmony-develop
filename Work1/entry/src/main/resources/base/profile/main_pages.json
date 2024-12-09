@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/car/mainPage",
+    "pages/car/otherPages/FirstPage",
+    "pages/car/otherPages/None"
+  ]
+}
